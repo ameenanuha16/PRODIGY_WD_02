@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Stopwatch | Prodigy WD 02</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="logo">NOVA<span>.</span></div>
+            <p class="subtitle">PRECISION TIMEKEEPER</p>
+        </header>
+
+        <section class="stopwatch-card">
+
+            <div class="status">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusText">READY TO START</span>
+            </div>
+
+            <div class="timer" aria-live="off">
+                <span id="minutes">00</span><small>MIN</small>
+                <span class="colon">:</span>
+                <span id="seconds">00</span><small>SEC</small>
+                <span class="colon">.</span>
+                <span id="milliseconds">00</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="buttons">
+                <button id="startBtn" class="start-btn">▶ START</button>
+                <button id="pauseBtn" class="pause-btn" disabled>Ⅱ PAUSE</button>
+                <button id="resetBtn" class="reset-btn">↻ RESET</button>
+                <button id="lapBtn" class="lap-btn" disabled>＋ LAP</button>
+            </div>
+
+            <div class="lap-section">
+                <div class="lap-heading">
+                    <h3>Lap Records</h3>
+                    <span id="lapCount">00 LAPS</span>
+                </div>
+
+                <div class="lap-list" id="lapList">
+                    <p class="empty-message">
+                        Your lap records will appear here.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>DESIGNED WITH PRECISION · 2026</p>
+            <p>PRODIGY INFOTECH | TASK 02</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

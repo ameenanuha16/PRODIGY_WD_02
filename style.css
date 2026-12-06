@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 25%, #29205a, transparent 45%),
+        #090817;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.logo span {
+    color: #ad83ff;
+}
+
+.subtitle {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #aaa0c8;
+    margin-top: 10px;
+}
+
+.stopwatch-card {
+    margin-top: 35px;
+    padding: 40px 35px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(177,140,255,0.2);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 70px rgba(0,0,0,0.4);
+}
+
+.status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa0c8;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #777;
+}
+
+.status-dot.running {
+    background: #53e6a5;
+    box-shadow: 0 0 12px #53e6a5;
+}
+
+.timer {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    margin: 50px 0 35px;
+    font-family: 'Orbitron', monospace;
+    font-size: clamp(34px, 9vw, 65px);
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 0 0 25px rgba(177,140,255,0.3);
+    font-variant-numeric: tabular-nums;
+}
+
+.timer small {
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    color: #a99bc9;
+    margin-right: 7px;
+}
+
+.colon {
+    color: #ad83ff;
+}
+
+.progress-track {
+    height: 4px;
+    width: 100%;
+    border-radius: 10px;
+    background: #30264d;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #8255e9, #c39bff);
+    transition: width 0.1s linear;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+}
+
+button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.start-btn {
+    background: linear-gradient(100deg, #7650d5, #ae83ff);
+    color: white;
+}
+
+.pause-btn {
+    background: #28213f;
+    color: white;
+    border: 1px solid #6c569e;
+}
+
+.reset-btn {
+    background: #242034;
+    color: #c6b9e8;
+}
+
+.lap-btn {
+    background: #30254f;
+    color: #d8c6ff;
+}
+
+.lap-section {
+    margin-top: 45px;
+    text-align: left;
+}
+
+.lap-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #38304d;
+}
+
+.lap-heading h3 {
+    font-size: 15px;
+}
+
+.lap-heading span {
+    font-size: 10px;
+    color: #ad83ff;
+    letter-spacing: 1px;
+}
+
+.lap-list {
+    max-height: 230px;
+    overflow-y: auto;
+}
+
+.lap-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    font-size: 13px;
+}
+
+.lap-number {
+    color: #b89aff;
+}
+
+.lap-time {
+    font-family: 'Orbitron', monospace;
+    font-size: 12px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 25px 5px;
+    font-size: 12px;
+    color: #9288aa;
+}
+
+footer {
+    margin-top: 30px;
+    color: #817894;
+    font-size: 9px;
+    letter-spacing: 2px;
+    line-height: 2.5;
+}
+
+@media (max-width: 480px) {
+    .stopwatch-card {
+        padding: 30px 15px;
+    }
+
+    .timer {
+        gap: 2px;
+        margin: 40px 0 30px;
+    }
+
+    .timer small {
+        font-size: 7px;
+        margin-right: 3px;
+    }
+
+    button {
+        padding: 14px 8px;
+        font-size: 10px;
+    }
+}
